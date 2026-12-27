@@ -1,0 +1,7 @@
+.iamallalone/
+.venv/
+
+input/
+output/
+
+.env
